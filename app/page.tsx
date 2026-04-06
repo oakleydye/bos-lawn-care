@@ -109,7 +109,7 @@ export default function Home() {
           </h1>
           <p className="text-lg text-muted-foreground max-w-xl">
             Professional lawn care services you can count on. From mowing to
-            seasonal cleanups, Bo&apos;s Lawn Care keeps your property looking
+            seasonal cleanups, B.O.S. Lawn Care keeps your property looking
             its best year-round.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 mt-2">
@@ -170,7 +170,7 @@ export default function Home() {
               Local, Reliable &amp; Built on Trust
             </h2>
             <p className="text-muted-foreground">
-              Bo&apos;s Lawn Care was founded right here in Logan, Utah. We know
+              B.O.S. Lawn Care was founded right here in Logan, Utah. We know
               the Cache Valley climate, the soil, and what it takes to keep
               lawns thriving through warm summers and cold winters.
             </p>
@@ -290,10 +290,10 @@ export default function Home() {
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
           <div className="flex items-center gap-2">
             <span>🌿</span>
-            <span className="font-semibold">Bo&apos;s Lawn Care</span>
+            <span className="font-semibold">B.O.S. Lawn Care</span>
           </div>
           <p className="text-background/60">
-            © {new Date().getFullYear()} Bo&apos;s Lawn Care · Logan, UT · All
+            © {new Date().getFullYear()} B.O.S. Lawn Care · Logan, UT · All
             rights reserved.
           </p>
           <div className="flex gap-4 text-background/60">
