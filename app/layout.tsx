@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Bo's Lawn Care | Logan, UT",
+  title: "B.O.S Lawn Care | Logan, UT",
   description: "Professional lawn care services in Logan, Utah. Mowing, edging, fertilization, and more.",
 };
 
